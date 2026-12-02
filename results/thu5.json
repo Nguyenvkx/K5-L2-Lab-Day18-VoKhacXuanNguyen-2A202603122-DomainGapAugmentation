@@ -1,0 +1,85 @@
+{
+  "name": "thu5",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "thêm augmentation nâng cao offline: đổi màu ảnh synth theo ảnh thật (hist), 1 bản sao mỗi ảnh, dán thêm tối đa 2 người. Không dùng fliplr để tách riêng tác động.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {
+      "copies": 1,
+      "style": "hist",
+      "apply_to": "synth",
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "cpu",
+  "train_seconds": 870,
+  "labels": "ad123a75a019",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 8,
+        "fp": 13,
+        "ap50": 30.1,
+        "recall": 30.8,
+        "precision": 38.1
+      },
+      "car": {
+        "support": 107,
+        "tp": 60,
+        "fp": 17,
+        "ap50": 60.2,
+        "recall": 56.1,
+        "precision": 77.9
+      },
+      "all": {
+        "support": 133,
+        "tp": 68,
+        "fp": 30,
+        "ap50": 45.2,
+        "recall": 51.1,
+        "precision": 69.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 95.5,
+        "precision": 95.5
+      },
+      "all": {
+        "support": 48,
+        "tp": 45,
+        "fp": 2,
+        "ap50": 99.6,
+        "recall": 93.8,
+        "precision": 95.7
+      }
+    }
+  }
+}

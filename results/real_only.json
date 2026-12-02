@@ -1,0 +1,79 @@
+{
+  "name": "real_only",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Baseline của lớp: chỉ 30 ảnh thật đã rà, không augmentation. Không sửa file này.",
+    "real": 1,
+    "synth": {
+      "count": 0
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 0,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 297,
+  "labels": "ad123a75a019",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 11,
+        "fp": 15,
+        "ap50": 27.2,
+        "recall": 42.3,
+        "precision": 42.3
+      },
+      "car": {
+        "support": 107,
+        "tp": 64,
+        "fp": 20,
+        "ap50": 64.8,
+        "recall": 59.8,
+        "precision": 76.2
+      },
+      "all": {
+        "support": 133,
+        "tp": 75,
+        "fp": 35,
+        "ap50": 46.0,
+        "recall": 56.4,
+        "precision": 68.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 16,
+        "fp": 3,
+        "ap50": 72.6,
+        "recall": 61.5,
+        "precision": 84.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 6,
+        "ap50": 99.0,
+        "recall": 95.5,
+        "precision": 77.8
+      },
+      "all": {
+        "support": 48,
+        "tp": 37,
+        "fp": 9,
+        "ap50": 85.8,
+        "recall": 77.1,
+        "precision": 80.4
+      }
+    }
+  }
+}

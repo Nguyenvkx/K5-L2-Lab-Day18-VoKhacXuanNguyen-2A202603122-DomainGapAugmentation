@@ -1,0 +1,10 @@
+{
+  "note": "synth đã lọc: bỏ đêm, sương, ảnh lỗi nhãn.",
+  "real": 1,
+  "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

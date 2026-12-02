@@ -1,0 +1,80 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "synth đã lọc: bỏ đêm, sương, ảnh lỗi nhãn.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "exclude": "experiments/synth_exclude.txt"
+    },
+    "augment": {},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 805,
+  "labels": "ad123a75a019",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 26,
+        "tp": 6,
+        "fp": 12,
+        "ap50": 28.6,
+        "recall": 23.1,
+        "precision": 33.3
+      },
+      "car": {
+        "support": 107,
+        "tp": 65,
+        "fp": 15,
+        "ap50": 66.1,
+        "recall": 60.7,
+        "precision": 81.2
+      },
+      "all": {
+        "support": 133,
+        "tp": 71,
+        "fp": 27,
+        "ap50": 47.3,
+        "recall": 53.4,
+        "precision": 72.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 26,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 92.9
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 48,
+        "fp": 2,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 96.0
+      }
+    }
+  }
+}
